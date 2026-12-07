@@ -22,7 +22,7 @@ int main() {
 
 	printf("책 몇권 더 추가할까요: ");
 	scanf("%d", &y);
-	p = realloc(p,(x+y) * sizeof(struct book));      //추가할때 
+	p = realloc(p,(x+y) * sizeof(struct book));      //추가할때 중요!!! realloc(포인터이름, 총계수 * sizeof(형식))
 
 	for (i = x; i < (x+y); i++) {                //for문 안의 내용중요
 		printf("추가할 책 번호, 이름 입력: ");
